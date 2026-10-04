@@ -1,11 +1,16 @@
 Package: databased
 Type: Package
-Title: What the Package Does (Title Case)
+Title: A File-Based Data Store for Excel Form Submissions
 Version: 0.1.0
-Author: Who wrote it
-Maintainer: The package maintainer <yourself@somewhere.net>
-Description: More about what it does (maybe more than one line)
-    Use four spaces when indenting paragraphs within the Description.
+Authors@R:
+    person("Geordie", "McRuer", , "geo.mcruer@gmail.com", role = c("aut", "cre"))
+Description: Turns a folder of Excel form submissions into a tidy, file-based store:
+    tracks the files on disk, reads only the ones that changed, reshapes them
+    against form templates, and saves the results with logs and point-in-time
+    snapshots as '.rda' files under one root directory. Built before the move to
+    SQL Server; most of that role has since passed to 'ezekiel', and 'tina' now
+    uses it mainly to save and load small objects with database_it() and
+    load_data().
 License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
